@@ -1,0 +1,89 @@
+# The settings of nuScenes, unchanged. Nothing was selected on View-of-Delft.
+dataset: vod
+root: data/vod
+tables: ""
+image_size: [1936, 1216]
+reference_camera: CAM_FRONT
+first_pass: {size: 1280, confidence: 0.15, batch: 12, merge: false}
+second_pass_size: 640
+sweeps: 0
+sweep_window: 0.45
+long_truck_share: 0.128
+weights: {yolo: yolov8l.pt, unidepth: weights/unidepth-v2-vitl14, sam: weights/sam2.1_hiera_tiny.pt, orientation: weights/orientation.pt}
+
+# Compared methods. Settings, radar input (joined: like RCLabel, short: the current and five earlier sweeps) and the offset of trucks
+# (metres) were selected per class with the human labels of the development scenes. RCLabel has no such settings.
+baselines:
+  camera:
+    Car: {radar: short, offset: 0.0}
+    Truck: {radar: short, offset: 0.0}
+    Pedestrian: {radar: short, offset: 0.0}
+    Cyclist: {radar: short, offset: 0.0}
+  rodnet:
+    Car: {radar: joined, offset: 0.0, s: 0.05, st: 0.5, sr: 0.3, box: 0}
+    Truck: {radar: short, offset: 0.0, s: 0.05, st: 0.5, sr: 0.6, box: 0}
+    Pedestrian: {radar: joined, offset: 0.0, s: 0.05, st: 0.5, sr: 0.6, box: 0}
+    Cyclist: {radar: short, offset: 0.0, s: 0.4, st: 1.0, sr: 0.6, box: 1}
+  centerfusion:
+    Car: {radar: joined, offset: 0.0, delta: 0.2}
+    Truck: {radar: short, offset: 0.0, delta: 1}
+    Pedestrian: {radar: joined, offset: 0.0, delta: 8}
+    Cyclist: {radar: joined, offset: 0.0, delta: 4}
+  caal_camera:
+    Car: {radar: joined, offset: 0.0, td: 0.5, cam: 0.1}
+    Truck: {radar: joined, offset: 0.0, td: 0.5, cam: 0.1}
+    Pedestrian: {radar: joined, offset: 0.0, td: 0.5, cam: 0.1}
+    Cyclist: {radar: joined, offset: 0.0, td: 1.5, cam: 0.1}
+  fgr:
+    Car: {radar: short, offset: 0.0, ks: [1.0], seg: 0.3}
+    Truck: {radar: joined, offset: 0.0, ks: [1.0], seg: 0.1}
+    Pedestrian: {radar: short, offset: 0.0, ks: [2.0], seg: 0.8}
+    Cyclist: {radar: joined, offset: 0.0, ks: [2.0], seg: 0.1}
+  association_net:
+    Car: {radar: joined, offset: 0.0, rule: 'ground, purified'}
+    Truck: {radar: joined, offset: 0.0, rule: 'both, purified'}
+    Pedestrian: {radar: short, offset: 0.0, rule: 'ground, purified'}
+    Cyclist: {radar: short, offset: 0.0, rule: 'ground, purified'}
+  ovm3d:
+    Car: {radar: short, offset: 0.0, lam: 3.0}
+    Truck: {radar: short, offset: 4.0, lam: 3.0}
+    Pedestrian: {radar: short, offset: 0.0, lam: 3.0}
+    Cyclist: {radar: short, offset: 0.0, lam: 3.0}
+  lidar_free:
+    Car: {radar: short, offset: 0.0, mean: 0}
+    Truck: {radar: short, offset: -2.0, mean: 0}
+    Pedestrian: {radar: short, offset: 0.0, mean: 0}
+    Cyclist: {radar: short, offset: 0.0, mean: 0}
+  caal:
+    Car: {radar: short, offset: 0.0, td: 3.0}
+    Truck: {radar: short, offset: -2.0, td: 5.0}
+    Pedestrian: {radar: short, offset: 0.0, td: 3.0}
+    Cyclist: {radar: short, offset: 0.0, td: 0.5}
+  nearest:
+    Car: {radar: short, offset: 0.0}
+    Truck: {radar: short, offset: 2.0}
+    Pedestrian: {radar: short, offset: 0.0}
+    Cyclist: {radar: short, offset: 0.0}
+  ground:
+    Car: {radar: short, offset: 0.0}
+    Truck: {radar: short, offset: 2.0}
+    Pedestrian: {radar: short, offset: 0.0}
+    Cyclist: {radar: short, offset: 0.0}
+  polynomial:
+    Car: {radar: joined, offset: 0.0, degree: 2}
+    Truck: {radar: joined, offset: 0.0, degree: 1}
+    Pedestrian: {radar: joined, offset: 0.0, degree: 2}
+    Cyclist: {radar: joined, offset: 0.0, degree: 2}
+
+# compared methods that combine all key frames of a video; settings selected on the development scenes
+video_baselines:
+  monosowa:
+    Car: {window: 0.0, limit: 0.5, offset: 0.0}
+    Truck: {window: 1.0, limit: 1.0, offset: 0.0}
+    Pedestrian: {window: 0.0, limit: 0.2, offset: 0.0}
+    Cyclist: {window: 3.0, limit: 0.5, offset: 0.0}
+  plot:
+    Car: {window: 1, percentile: 35, offset: 1.5}
+    Truck: {window: 5, percentile: 5, offset: 1.5}
+    Pedestrian: {window: 1, percentile: 50, offset: 0.0}
+    Cyclist: {window: 9, percentile: 50, offset: 0.0}

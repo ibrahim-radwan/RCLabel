@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper."
+title: "RCLabel: Radar-Camera 3D Auto-Labeling via Probabilistic Association and Temporal Completion"
+type: software
+authors:
+  - family-names: "Radwan"
+    given-names: "Ibrahim"
+    affiliation: "University of Canberra"
+  - family-names: "Issa"
+    given-names: "Wael"
+    affiliation: "University of Canberra"

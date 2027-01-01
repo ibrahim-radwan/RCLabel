@@ -1,0 +1,603 @@
+{
+ "description": "Share of observations (%) with a position error below 0.5, 1, 2 and 4 m, and boxes above an IoU of 0.3, 0.5 and 0.7",
+ "localization": {
+  "Car": {
+   "RCLabel": [
+    44.2,
+    66.8,
+    77.7,
+    85.3
+   ],
+   "camera": [
+    23.6,
+    45.4,
+    65.6,
+    81.9
+   ],
+   "rodnet": [
+    34.5,
+    60.7,
+    75.7,
+    84.7
+   ],
+   "centerfusion": [
+    13.7,
+    29.9,
+    60.0,
+    75.5
+   ],
+   "caal_camera": [
+    24.2,
+    47.5,
+    69.7,
+    81.1
+   ],
+   "fgr": [
+    16.3,
+    30.1,
+    43.9,
+    55.6
+   ],
+   "association_net": [
+    22.6,
+    43.8,
+    61.3,
+    71.0
+   ],
+   "ovm3d": [
+    16.9,
+    33.6,
+    57.4,
+    77.0
+   ],
+   "lidar_free": [
+    12.5,
+    19.8,
+    25.8,
+    31.7
+   ],
+   "caal": [
+    9.0,
+    17.9,
+    27.0,
+    31.4
+   ],
+   "nearest": [
+    19.1,
+    36.3,
+    49.3,
+    57.3
+   ],
+   "ground": [
+    17.1,
+    32.9,
+    47.0,
+    55.5
+   ],
+   "monosowa": [
+    20.4,
+    41.2,
+    64.8,
+    81.6
+   ],
+   "polynomial": [
+    16.5,
+    32.3,
+    47.7,
+    59.9
+   ],
+   "plot": [
+    21.4,
+    44.0,
+    65.3,
+    81.8
+   ]
+  },
+  "Truck": {
+   "RCLabel": [
+    12.4,
+    30.7,
+    56.8,
+    77.7
+   ],
+   "camera": [
+    8.0,
+    20.9,
+    43.8,
+    70.4
+   ],
+   "rodnet": [
+    8.4,
+    22.4,
+    48.7,
+    75.9
+   ],
+   "centerfusion": [
+    1.9,
+    7.2,
+    21.2,
+    59.3
+   ],
+   "caal_camera": [
+    4.5,
+    15.4,
+    39.6,
+    72.4
+   ],
+   "fgr": [
+    6.7,
+    15.3,
+    30.4,
+    52.7
+   ],
+   "association_net": [
+    2.4,
+    9.9,
+    24.6,
+    50.6
+   ],
+   "ovm3d": [
+    1.8,
+    4.9,
+    15.7,
+    44.7
+   ],
+   "lidar_free": [
+    3.0,
+    8.5,
+    19.6,
+    33.8
+   ],
+   "caal": [
+    2.6,
+    8.5,
+    20.5,
+    34.6
+   ],
+   "nearest": [
+    2.9,
+    8.2,
+    22.7,
+    55.1
+   ],
+   "ground": [
+    1.0,
+    3.5,
+    10.9,
+    35.2
+   ],
+   "monosowa": [
+    6.8,
+    20.0,
+    44.4,
+    69.2
+   ],
+   "polynomial": [
+    3.9,
+    11.9,
+    27.7,
+    52.4
+   ],
+   "plot": [
+    11.9,
+    28.9,
+    49.6,
+    70.3
+   ]
+  },
+  "Pedestrian": {
+   "RCLabel": [
+    48.6,
+    62.2,
+    75.6,
+    87.8
+   ],
+   "camera": [
+    33.2,
+    52.1,
+    69.2,
+    84.1
+   ],
+   "rodnet": [
+    40.7,
+    60.8,
+    72.5,
+    84.8
+   ],
+   "centerfusion": [
+    42.0,
+    56.3,
+    70.5,
+    86.1
+   ],
+   "caal_camera": [
+    32.2,
+    48.6,
+    62.6,
+    75.7
+   ],
+   "fgr": [
+    19.6,
+    31.6,
+    42.6,
+    54.0
+   ],
+   "association_net": [
+    25.1,
+    38.9,
+    48.7,
+    62.4
+   ],
+   "ovm3d": [
+    34.2,
+    53.3,
+    72.4,
+    86.2
+   ],
+   "lidar_free": [
+    6.5,
+    9.2,
+    12.6,
+    19.1
+   ],
+   "caal": [
+    6.1,
+    9.1,
+    13.0,
+    19.1
+   ],
+   "nearest": [
+    20.4,
+    32.2,
+    40.1,
+    50.5
+   ],
+   "ground": [
+    17.2,
+    26.3,
+    32.9,
+    43.6
+   ],
+   "monosowa": [
+    32.2,
+    52.5,
+    69.5,
+    83.6
+   ],
+   "polynomial": [
+    14.7,
+    24.2,
+    35.9,
+    52.5
+   ],
+   "plot": [
+    36.1,
+    54.3,
+    70.0,
+    84.6
+   ]
+  },
+  "Cyclist": {
+   "RCLabel": [
+    44.0,
+    72.5,
+    81.7,
+    89.0
+   ],
+   "camera": [
+    35.8,
+    56.0,
+    78.9,
+    89.9
+   ],
+   "rodnet": [
+    33.0,
+    58.7,
+    69.7,
+    73.4
+   ],
+   "centerfusion": [
+    36.7,
+    63.3,
+    86.2,
+    94.5
+   ],
+   "caal_camera": [
+    27.5,
+    64.2,
+    82.6,
+    88.1
+   ],
+   "fgr": [
+    10.1,
+    19.3,
+    27.5,
+    31.2
+   ],
+   "association_net": [
+    24.8,
+    51.4,
+    67.9,
+    71.6
+   ],
+   "ovm3d": [
+    37.6,
+    57.8,
+    80.7,
+    95.4
+   ],
+   "lidar_free": [
+    10.1,
+    16.5,
+    21.1,
+    22.0
+   ],
+   "caal": [
+    8.3,
+    15.6,
+    21.1,
+    21.1
+   ],
+   "nearest": [
+    24.8,
+    47.7,
+    60.6,
+    66.1
+   ],
+   "ground": [
+    21.1,
+    42.2,
+    53.2,
+    57.8
+   ],
+   "monosowa": [
+    26.6,
+    56.9,
+    79.8,
+    92.7
+   ],
+   "polynomial": [
+    17.4,
+    33.9,
+    51.4,
+    63.3
+   ],
+   "plot": [
+    33.9,
+    58.7,
+    75.2,
+    88.1
+   ]
+  }
+ },
+ "boxes": {
+  "Car": {
+   "RCLabel": {
+    "bev": [
+     65.6,
+     51.4,
+     29.2
+    ],
+    "3d": [
+     61.4,
+     45.3,
+     15.1
+    ]
+   },
+   "rodnet": {
+    "bev": [
+     61.0,
+     44.5,
+     21.6
+    ],
+    "3d": [
+     56.5,
+     38.3,
+     9.8
+    ]
+   },
+   "association_net": {
+    "bev": [
+     46.3,
+     32.0,
+     14.2
+    ],
+    "3d": [
+     43.2,
+     27.4,
+     6.0
+    ]
+   }
+  },
+  "Truck": {
+   "RCLabel": {
+    "bev": [
+     60.2,
+     35.1,
+     8.5
+    ],
+    "3d": [
+     56.2,
+     27.7,
+     2.7
+    ]
+   },
+   "rodnet": {
+    "bev": [
+     51.0,
+     25.1,
+     4.1
+    ],
+    "3d": [
+     45.9,
+     17.6,
+     1.5
+    ]
+   },
+   "association_net": {
+    "bev": [
+     26.6,
+     10.4,
+     1.3
+    ],
+    "3d": [
+     23.0,
+     7.2,
+     0.4
+    ]
+   }
+  }
+ },
+ "all_objects": {
+  "Car": {
+   "RCLabel": {
+    "recall": 60.0,
+    "precision": 32.5
+   },
+   "camera": {
+    "recall": 43.0,
+    "precision": 23.2
+   },
+   "rodnet": {
+    "recall": 55.1,
+    "precision": 30.3
+   },
+   "centerfusion": {
+    "recall": 30.7,
+    "precision": 16.4
+   },
+   "caal_camera": {
+    "recall": 43.2,
+    "precision": 23.9
+   },
+   "fgr": {
+    "recall": 27.9,
+    "precision": 16.6
+   },
+   "association_net": {
+    "recall": 39.5,
+    "precision": 22.8
+   },
+   "ovm3d": {
+    "recall": 34.1,
+    "precision": 18.0
+   },
+   "lidar_free": {
+    "recall": 17.4,
+    "precision": 16.6
+   },
+   "caal": {
+    "recall": 15.8,
+    "precision": 15.5
+   },
+   "nearest": {
+    "recall": 33.0,
+    "precision": 21.8
+   },
+   "ground": {
+    "recall": 30.5,
+    "precision": 23.0
+   }
+  },
+  "Truck": {
+   "RCLabel": {
+    "recall": 20.0,
+    "precision": 14.8
+   },
+   "camera": {
+    "recall": 13.8,
+    "precision": 10.1
+   },
+   "rodnet": {
+    "recall": 14.4,
+    "precision": 10.6
+   },
+   "centerfusion": {
+    "recall": 5.6,
+    "precision": 4.1
+   },
+   "caal_camera": {
+    "recall": 9.7,
+    "precision": 7.2
+   },
+   "fgr": {
+    "recall": 9.3,
+    "precision": 7.5
+   },
+   "association_net": {
+    "recall": 6.7,
+    "precision": 5.3
+   },
+   "ovm3d": {
+    "recall": 2.9,
+    "precision": 2.2
+   },
+   "lidar_free": {
+    "recall": 5.1,
+    "precision": 5.0
+   },
+   "caal": {
+    "recall": 5.5,
+    "precision": 5.4
+   },
+   "nearest": {
+    "recall": 4.9,
+    "precision": 4.0
+   },
+   "ground": {
+    "recall": 2.2,
+    "precision": 2.0
+   }
+  },
+  "Pedestrian": {
+   "RCLabel": {
+    "recall": 43.5,
+    "precision": 38.7
+   },
+   "camera": {
+    "recall": 38.3,
+    "precision": 34.2
+   },
+   "rodnet": {
+    "recall": 43.3,
+    "precision": 38.7
+   },
+   "centerfusion": {
+    "recall": 41.6,
+    "precision": 36.8
+   },
+   "caal_camera": {
+    "recall": 36.0,
+    "precision": 32.6
+   },
+   "fgr": {
+    "recall": 25.0,
+    "precision": 24.3
+   },
+   "association_net": {
+    "recall": 29.0,
+    "precision": 26.7
+   },
+   "ovm3d": {
+    "recall": 39.2,
+    "precision": 34.8
+   },
+   "lidar_free": {
+    "recall": 7.1,
+    "precision": 13.4
+   },
+   "caal": {
+    "recall": 7.0,
+    "precision": 13.7
+   },
+   "nearest": {
+    "recall": 22.3,
+    "precision": 28.6
+   },
+   "ground": {
+    "recall": 18.3,
+    "precision": 24.6
+   }
+  }
+ }
+}
