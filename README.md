@@ -44,19 +44,12 @@ The compared methods are our re-implementations of the step that places the obje
 
 ### Examples
 
-Two scenes of TruckScenes (top) and two of nuScenes (bottom), chosen where RCLabel leads most. The numbers count the
-objects found within 1 m.
+Six test scenes, one of TruckScenes (top) and five of nuScenes, chosen from those where RCLabel leads most. The numbers
+count the objects found within 1 m.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/comparison_dark.png">
-  <img alt="RCLabel compared with the RODNet teacher and AssociationNet" src="assets/comparison_light.png">
-</picture>
-
-RCLabel boxes (color) and human boxes (black, white in dark mode):
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/example_dark.png">
-  <img alt="Labels of RCLabel and human boxes" src="assets/example_light.png">
+  <img alt="RCLabel compared with the RODNet teacher and AssociationNet in rain, clear weather and at night" src="assets/comparison_light.png">
 </picture>
 
 ## Installation
