@@ -5,17 +5,17 @@ Ibrahim Radwan\*, Wael Issa\* (\*equal contribution), University of Canberra
 RCLabel turns camera and radar recordings into 3D boxes of cars, trucks, pedestrians and cyclists, without LiDAR
 and without 3D annotation of the recordings. The boxes can be used to train a 3D object detector.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/overview_dark.png">
-  <img alt="RCLabel boxes in the image and from above, and the steps for one car" src="assets/overview_light.png">
-</picture>
+<p>
+  <a href="assets/overview_light.png#gh-light-mode-only"><img alt="RCLabel boxes in the image and from above, and the steps for one car" src="assets/overview_light.png"></a>
+  <a href="assets/overview_dark.png#gh-dark-mode-only"><img alt="RCLabel boxes in the image and from above, and the steps for one car" src="assets/overview_dark.png"></a>
+</p>
 
 ## Method
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/method_dark.png">
-  <img alt="The steps of RCLabel" src="assets/method_light.png">
-</picture>
+<p>
+  <a href="assets/method_light.png#gh-light-mode-only"><img alt="The steps of RCLabel" src="assets/method_light.png"></a>
+  <a href="assets/method_dark.png#gh-dark-mode-only"><img alt="The steps of RCLabel" src="assets/method_dark.png"></a>
+</p>
 
 ## Results
 
@@ -47,10 +47,10 @@ The compared methods are our re-implementations of the step that places the obje
 Six test scenes, one of TruckScenes (top) and five of nuScenes, chosen from those where RCLabel leads most. The numbers
 count the objects found within 1 m.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/comparison_dark.png">
-  <img alt="RCLabel compared with the RODNet teacher and AssociationNet in rain, clear weather and at night" src="assets/comparison_light.png">
-</picture>
+<p>
+  <a href="assets/comparison_light.png#gh-light-mode-only"><img alt="RCLabel compared with the RODNet teacher and AssociationNet in rain, clear weather and at night" src="assets/comparison_light.png"></a>
+  <a href="assets/comparison_dark.png#gh-dark-mode-only"><img alt="RCLabel compared with the RODNet teacher and AssociationNet in rain, clear weather and at night" src="assets/comparison_dark.png"></a>
+</p>
 
 ## Installation
 
