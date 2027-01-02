@@ -45,7 +45,8 @@ The compared methods are our re-implementations of the step that places the obje
 ### Examples
 
 Six test scenes, one of TruckScenes (top) and five of nuScenes, chosen from those where RCLabel leads most. The numbers
-count the objects found within 1 m.
+count the objects found within 1 m. Radar points are colored by their speed relative to the recording
+vehicle (blue: getting closer, red: moving away).
 
 <p>
   <a href="assets/comparison_light.png#gh-light-mode-only"><img alt="RCLabel compared with the RODNet teacher and AssociationNet in rain, clear weather and at night" src="assets/comparison_light.png"></a>
